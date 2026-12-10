@@ -51,6 +51,7 @@
 - https://mytoken.top/ - 全球Token站，77+ AI 模型统一 API 接入，低延迟优化路由，企业级安全加密，按量计费透明定价，多节点全球加速
 - https://api.mooko.ai/ 木瓜AI-大模型中转平台 推荐一个 倍率0.01，等于1分=1刀，不介意的老铁用的邀请码吧 https://api.mooko.ai/register?aff=hU6L  
 - https://vip.voycloud.com/ VoycloudAi-大模型中转平台，提供整合工具，计费透明，多种模式链接  
+- https://beiluoxi.xyz/ - 北洛API，独立第三方多模型 API 网关，按量计费，提供[接入文档](https://beiluoxi.xyz/help/_full.html)与[公开价目](https://beiluoxi.xyz/model-plaza)；站内 gpt-6.2-sol 特惠组每百万 token 输入 ¥0.078、输出 ¥0.39（2026-12-11，实际按模型与分组计费）。
 --- 
 
 
