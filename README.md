@@ -51,6 +51,7 @@
 - https://mytoken.top/ - 全球Token站，77+ AI 模型统一 API 接入，低延迟优化路由，企业级安全加密，按量计费透明定价，多节点全球加速
 - https://api.mooko.ai/ 木瓜AI-大模型中转平台 推荐一个 倍率0.01，等于1分=1刀，不介意的老铁用的邀请码吧 https://api.mooko.ai/register?aff=hU6L  
 - https://vip.voycloud.com/ VoycloudAi-大模型中转平台，提供整合工具，计费透明，多种模式链接  
+- https://vooqi.xyz/ - 伍六七API（Vooqi API），GPT、Claude、Gemini、Grok 等多模型 API 聚合中转，支持 OpenAI / Anthropic 兼容接口，预充值按量计费；运营者提供的信息为 1 元起充，支持微信、支付宝、USDT，可开票。价格与模型以[模型广场](https://vooqi.xyz/model-plaza?embedded=1)为准，[接入文档](https://vooqi.xyz/docs/)。
 --- 
 
 
