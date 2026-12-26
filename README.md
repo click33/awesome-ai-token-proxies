@@ -61,3 +61,4 @@ QQ 交流群：1085258786，[点击加入](https://qm.qq.com/q/yQhHEMFmb8)
 微信交流群：
 
 <img src="https://res.dev33.cn/contact/ai-coding-wx-group-qr.png?date=2026-12-17" width="230px" title="微信群" />
+- https://api.yqiai.ai - 元启AI（YQI AI，运营方自荐），AI大模型API聚合平台，一个Key一个Base URL调用Claude/GPT/Gemini/DeepSeek/GLM/Grok/Kimi，兼容OpenAI与Anthropic协议，可用于Claude Code/Codex/Cursor/Cherry Studio/Dify；按量计费倍率官网模型广场公开，¥10起充微信支付宝，企业增值税发票/对公转账/子账号多Key/报表导出，月用量¥1万以上折扣；新用户进QQ群1036990067领$10测试额度，返佣合作10%；文档 https://docs.yqiai.ai ，联系微信 Cnony80 / 邮箱 butlgme@gmail.com
