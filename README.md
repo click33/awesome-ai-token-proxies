@@ -48,6 +48,7 @@
 - https://axisapi.cn/ Axis Api中转，稳定接入各种gpt模型，我们的核心宗旨是【稳定】与【安全】，全力保障用户的基本响应速度。我们不盲目拼低价，但我们保证每一分钱都用在服务本身的稳定上。
 - https://api.tokenshen.top/ 我不是token神，claude 、codex 低价满血、保真； codex plus目前0.05/刀 pro0.2/刀;生图不限制分辨率0.06/刀 --20260608
 - https://muskapi.cc/ - MuskAI，高性能 AI API 平台，支持 Claude、ChatGPT、Gemini、DeepSeek、Grok 等主流模型，OpenAI 兼容接口，多节点负载均衡，按量计费透明记录，全球 CDN 加速
+- https://vola.buzz/ - vola，Sub2API，GPT-6.3A，0.03倍率，¥1=$1，支付宝1元起充，无注册赠金，可开票，QQ群1053043356，Base URL https://vola.buzz/v1
 - https://mytoken.top/ - 全球Token站，77+ AI 模型统一 API 接入，低延迟优化路由，企业级安全加密，按量计费透明定价，多节点全球加速
 - https://api.mooko.ai/ 木瓜AI-大模型中转平台 推荐一个 倍率0.01，等于1分=1刀，不介意的老铁用的邀请码吧 https://api.mooko.ai/register?aff=hU6L  
 - https://vip.voycloud.com/ VoycloudAi-大模型中转平台，提供整合工具，计费透明，多种模式链接  
@@ -60,4 +61,4 @@ QQ 交流群：1085258786，[点击加入](https://qm.qq.com/q/yQhHEMFmb8)
 
 微信交流群：
 
-<img src="https://res.dev33.cn/contact/ai-coding-wx-group-qr.png?date=2026-12-17" width="230px" title="微信群" />
+<img src="https://res.dev33.cn/contact/ai-coding-wx-group-qr.png?date=2026-12-17" width="230px" title="微信群" />- - https://vola.buzz/ - - https://vola.buzz/ 
