@@ -61,3 +61,4 @@ QQ 交流群：1085258786，[点击加入](https://qm.qq.com/q/yQhHEMFmb8)
 微信交流群：
 
 <img src="https://res.dev33.cn/contact/ai-coding-wx-group-qr.png?date=2026-12-31" width="230px" title="微信群" />
+- https://api.opens.chat/ - Opens智算，AI API 服务；运营方自述 24 小时稳定、首字延迟 1–3 秒，1:1 充值（以官网为准，未经独立核验）。
